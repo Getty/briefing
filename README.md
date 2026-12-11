@@ -1,5 +1,7 @@
 # briefing
 
+> **Temporarily not maintained, may be reactivated.**
+
 > **Superseded.** Claude Code now preloads an agent's skills natively.
 
 briefing used to put the full text of an agent's declared skills into a subagent's
